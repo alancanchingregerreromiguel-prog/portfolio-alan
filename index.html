@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alan Canchingre | Desarrollador</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">ALAN
+            <span style="color: rgb(89, 89, 242);">DEV</span></a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+            <button class="editor-toggle" id="editor-toggle" type="button" aria-label="Abrir modo edición" title="Modo edición"></button>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-small">DESARROLLADOR · FULL STACK</p>
+
+                <h1>
+                    Hola, soy <span>Alan</span>.
+                </h1>
+
+                <p class="hero-description">
+                    Creo aplicaciones y experiencias web enfocadas
+                    en resolver problemas reales mediante tecnología.
+                    intento faciliar la vida de las personas a traves de soluciones digitales.
+                    no solo son lineas de codigo, es una forma de poder emprender, crear, innovar
+                    aun en la situacion tan tecnologicamente avanzada en la que vivimoos.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn primary">
+                        Ver proyectos
+                    </a>
+
+                    <a href="#contacto" class="btn secondary">
+                        Contactarme
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-portrait" aria-hidden="true">
+                <img src="assets/img/alan-portrait.png" alt="Alan Canchingre">
+                
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi" class="section">
+
+            <p class="section-label">01 / SOBRE MÍ</p>
+
+            <h2>
+                Construyendo soluciones<br>
+                con tecnología.
+            </h2>
+
+            <p class="section-text">
+                Soy Alan, desarrollador interesado en crear aplicaciones,
+                sistemas y proyectos tecnológicos que combinen funcionalidad,
+                diseño y una buena experiencia de usuario.
+            </p>
+
+        </section>
+
+
+        <!-- HABILIDADES -->
+        <section class="section">
+
+            <p class="section-label">02 / HABILIDADES</p>
+
+            <div class="skills">
+
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">Java</div>
+                <div class="skill">C++</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">MongoDB</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="section">
+
+            <p class="section-label">03 / PROYECTOS</p>
+
+            <h2>Algunos proyectos.</h2>
+
+            <div class="projects" id="projects-list">
+
+                <article class="project" data-project-id="matriculas" tabindex="0" role="button" aria-label="Ver proyecto Sistema de Matrículas">
+                    <div class="project-media" aria-hidden="true">
+                        <img data-field="image" src="" alt="">
+                    </div>
+                    <div class="project-number">01</div>
+
+                    <h3 data-field="title">Sistema de Matrículas</h3>
+
+                    <p data-field="description">
+                        Aplicación desarrollada para gestionar
+                        procesos de matriculación y registros.
+                    </p>
+
+                    <span data-field="technologies">Python · Flask · SQLite</span>
+                    <span class="project-link">Ver proyecto ↗</span>
+                </article>
+
+ <!--aqui se separan los proyectos se puede copiar y pegar para asi no empezar a coodear todo el modulo de proyecto nuevo-->
+
+                <article class="project" data-project-id="papeleria" tabindex="0" role="button" aria-label="Ver proyecto Sistema de papeleria">
+                    <div class="project-media" aria-hidden="true">
+                        <img data-field="image" src="" alt="">
+                    </div>
+                    <div class="project-number">02</div>
+
+                    <h3 data-field="title">Sistema de inventario de papeleria</h3>
+
+                    <p data-field="description">
+                        Aplicación desarrollada para gestionar
+                        la venta de productos relacionados a la papeleria, sistema con pago, QR, listado, stocks, etc.
+                    </p>
+
+                    <span data-field="technologies">Python · Flask · SQLite · JavaScript </span>
+                    <span class="project-link">Ver proyecto ↗</span>
+                </article>
+
+
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="section contact">
+
+            <p class="section-label">04 / CONTACTO</p>
+
+            <h2>
+                ¿Tienes un proyecto<br>
+                en mente?
+            </h2>
+
+            <p>
+                Estoy disponible para colaborar y desarrollar
+                nuevos proyectos.
+            </p>
+
+           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alancanchingregerreromiguel@gmail.com"
+           target="_blank"
+           class="btn primary">
+           Enviar correo
+           </a>
+
+        </section>
+
+    </main>
+
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <dialog class="modal" id="password-modal" aria-labelledby="password-title">
+        <div class="modal-content small-modal">
+            <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+            <p class="section-label">ÁREA PRIVADA</p>
+            <h2 id="password-title">Modo edición</h2>
+            <p>Introduce tu contraseña para editar los proyectos.</p>
+            <form id="password-form" class="password-form">
+                <label for="editor-password">Contraseña</label>
+                <input id="editor-password" type="password" autocomplete="current-password" required>
+                <p class="form-error" id="password-error" aria-live="polite"></p>
+                <button class="btn primary" type="submit">Entrar</button>
+            </form>
+        </div>
+    </dialog>
+
+    <dialog class="modal" id="project-modal" aria-labelledby="project-modal-title">
+        <div class="modal-content project-modal-content">
+            <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+            <p class="section-label" id="project-modal-number"></p>
+            <div class="project-modal-image" id="project-modal-image-wrap">
+                <img id="project-modal-image" src="" alt="">
+            </div>
+            <h2 id="project-modal-title"></h2>
+            <p class="project-modal-description" id="project-modal-description"></p>
+            <p class="project-modal-tech" id="project-modal-tech"></p>
+            <a class="btn secondary project-demo-link" id="project-demo-link" href="#" target="_blank" rel="noopener">Ver proyecto ↗</a>
+        </div>
+    </dialog>
+
+    <dialog class="modal" id="editor-modal" aria-labelledby="editor-title">
+        <div class="modal-content editor-modal-content">
+            <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+            <p class="section-label">ÁREA PRIVADA / EDICIÓN</p>
+            <h2 id="editor-title">Editar proyectos</h2>
+            <p>Elige un proyecto para modificar su información.</p>
+            <div class="editor-project-list" id="editor-project-list"></div>
+            <form id="project-editor-form" class="project-editor-form" hidden>
+                <input id="editing-project-id" type="hidden">
+                <label for="project-title-input">Título</label>
+                <input id="project-title-input" type="text" required>
+                <label for="project-description-input">Descripción</label>
+                <textarea id="project-description-input" rows="4" required></textarea>
+                <label for="project-technologies-input">Tecnologías</label>
+                <input id="project-technologies-input" type="text" required>
+                <label for="project-url-input">Enlace de demo <span>(opcional)</span></label>
+                <input id="project-url-input" type="url" placeholder="https://...">
+                <label for="project-image-input">Imagen del proyecto <span>(opcional)</span></label>
+                <input id="project-image-input" type="file" accept="image/png, image/jpeg, image/webp">
+                <div class="editor-image-preview" id="editor-image-preview" hidden>
+                    <img id="editor-image-preview-image" src="" alt="Vista previa del proyecto">
+                </div>
+                <p class="form-status" id="project-save-status" aria-live="polite"></p>
+                <div class="editor-actions">
+                    <button class="btn primary" type="submit">Guardar cambios</button>
+                    <button class="btn secondary" id="reset-projects" type="button">Restablecer</button>
+                    <button class="btn danger" id="delete-project" type="button">Borrar proyecto</button>
+                </div>
+            </form>
+        </div>
+    </dialog>
+
+
+    <footer>
+        <p>© 2026 Alan Canchingre</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
