@@ -5,7 +5,7 @@ const DEFAULT_PROJECTS = {
         description: "Aplicación desarrollada para gestionar procesos de matriculación y registros.",
         technologies: "Python · Flask · SQLite",
         url: "",
-        image: ""
+        image: "assets/img/matri.png"
     },
     papeleria: {
         number: "02",
@@ -13,7 +13,7 @@ const DEFAULT_PROJECTS = {
         description: "Aplicación desarrollada para gestionar la venta de productos relacionados a la papeleria, sistema con pago, QR, listado, stocks, etc.",
         technologies: "Python · Flask · SQLite · JavaScript",
         url: "",
-        image: ""
+        image: "assets/img/paper.png"
     }
 };
 
